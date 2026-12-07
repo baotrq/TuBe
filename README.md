@@ -40,7 +40,9 @@ Tu Bé is a personal fork of [Stream Tube](https://github.com/Avaneesh-Inamdar/S
 
 ## Install
 
-**Windows:** download `TuBe-windows-x64.zip`, unzip it and run `streamtube.exe` in the `Tu Be` folder. Keep `libmpv-2.dll` beside it. Windows SmartScreen may warn because the app is not signed; choose *More info → Run anyway*.
+**Windows:** download `TuBe-1.2.0-setup.exe` and run it. It installs Tu Bé for your user account (no administrator prompt), adds it to the Start menu so you can search for it and pin it to the taskbar, and can be removed from *Settings → Apps*. Windows SmartScreen may warn because the app is not signed; choose *More info → Run anyway*.
+
+Prefer not to install? Download `TuBe-windows-x64.zip` instead, unzip it and run `streamtube.exe` in the `Tu Be` folder. Keep `libmpv-2.dll` beside it.
 
 **Android:** download `TuBe-android.apk` and open it on your phone. You will need to allow installing from that source. The app installs as its own app (`com.baotrq.tube`) and does not replace Stream Tube.
 
@@ -86,7 +88,9 @@ Tu Bé là bản fork cá nhân của [Stream Tube](https://github.com/Avaneesh-
 
 ## Cài đặt
 
-**Windows:** tải `TuBe-windows-x64.zip`, giải nén rồi chạy `streamtube.exe` trong thư mục `Tu Be`. Giữ `libmpv-2.dll` nằm cạnh tệp đó. Windows SmartScreen có thể cảnh báo vì ứng dụng chưa được ký; chọn *More info → Run anyway*.
+**Windows:** tải `TuBe-1.2.0-setup.exe` rồi chạy. Trình cài đặt cài Tu Bé cho tài khoản của bạn (không cần quyền quản trị), thêm vào menu Start để bạn tìm và ghim lên thanh tác vụ, và có thể gỡ trong *Settings → Apps*. Windows SmartScreen có thể cảnh báo vì ứng dụng chưa được ký; chọn *More info → Run anyway*.
+
+Không muốn cài đặt? Tải `TuBe-windows-x64.zip`, giải nén rồi chạy `streamtube.exe` trong thư mục `Tu Be`. Giữ `libmpv-2.dll` nằm cạnh tệp đó.
 
 **Android:** tải `TuBe-android.apk` và mở trên điện thoại. Bạn cần cho phép cài từ nguồn đó. Ứng dụng được cài riêng (`com.baotrq.tube`), không thay thế Stream Tube.
 
